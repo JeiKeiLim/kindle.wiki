@@ -15,3 +15,20 @@ $ conda create -n kindle python=3.8
 $ make dev
 ```
 
+
+# How to commit
+1. Write your code
+2. Check formatter
+```shell
+$ make format
+```
+3. Check linter
+```shell
+$ make lint
+```
+4. Check unit test
+```shell
+$ make test
+```
+
+* pre-commit will be installed when you run `make dev` but we recommend you to run formatter and linter often.
