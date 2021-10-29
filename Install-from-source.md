@@ -11,12 +11,12 @@ $ conda create -n kindle python=3.8
 
 3. Install requirements
 ```shell
-$ make install
+$ ./run_check.sh init
 ```
 
 4. Build wheel package
 ```shell
-$ make build-pypi
+$ ./run_check.sh build
 ```
 
 5. Install wheel package
